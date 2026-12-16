@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TR Digital Studio: curriculum professionali, volantini pubblicitari e grafiche social.">
+  <meta name="theme-color" content="#111111">
+  <title>TR Digital Studio | Diamo forma alle tue idee</title>
+  <style>
+    :root{--bg:#101010;--panel:#191919;--gold:#d8b66a;--gold2:#f0d99c;--text:#f7f4ed;--muted:#b9b4a9}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,90%);margin:auto}
+    header{position:sticky;top:0;background:#101010ed;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff16;z-index:5}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px 0}
+    .brand{font-weight:800;letter-spacing:1.8px}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+    .navlinks a:hover{color:var(--gold)}
+    .hero{padding:94px 0 82px;background:radial-gradient(ellipse at 75% 20%,#6d54251f,transparent 45%)}
+    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-2px;margin:17px 0}
+    h1 em{font-style:normal;color:var(--gold)}
+    .lead{max-width:620px;color:var(--muted);font-size:18px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:13px 21px;border-radius:5px;font-weight:bold;border:1px solid var(--gold);transition:.2s}
+    .btn.primary{background:var(--gold);color:#17130a}.btn:hover{transform:translateY(-2px);background:var(--gold2);color:#17130a}
+    section{padding:70px 0;border-top:1px solid #ffffff12}
+    h2{font-size:clamp(28px,4vw,40px);margin:8px 0 12px}
+    .sub{color:var(--muted);max-width:650px;margin-top:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:30px}
+    .card{background:var(--panel);border:1px solid #ffffff14;border-radius:10px;padding:24px}
+    .icon{font-size:27px}.card h3{margin:12px 0 6px}.card p{color:var(--muted);font-size:14px}
+    .price{color:var(--gold);font-size:22px;font-weight:bold;margin-top:16px}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:30px}
+    .sample{min-height:190px;border-radius:10px;padding:20px;background:linear-gradient(145deg,#27231b,#151515);border:1px solid #d8b66a55;display:flex;flex-direction:column;justify-content:space-between}
+    .sample small{color:var(--gold);letter-spacing:2px}.sample strong{font-size:23px;line-height:1.15}
+    .sample span{font-size:12px;color:var(--muted)}
+    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+    .step{border-left:2px solid var(--gold);padding:4px 0 4px 17px}.step b{color:var(--gold)}
+    .contact{background:linear-gradient(120deg,#211c12,#151515);border:1px solid #d8b66a55;border-radius:14px;padding:35px}
+    footer{padding:28px 0;color:var(--muted);font-size:12px;border-top:1px solid #ffffff12}
+    .wa{position:fixed;right:20px;bottom:20px;background:#25D366;color:#082b16;padding:13px 18px;border-radius:30px;font-weight:bold;box-shadow:0 6px 25px #0008;z-index:6}
+    @media(max-width:760px){.navlinks{gap:12px;font-size:12px}.grid,.portfolio,.how{grid-template-columns:1fr}.hero{padding:68px 0}.contact{padding:25px}}
+    @media(max-width:430px){.navlinks a:nth-child(2){display:none}.brand{font-size:13px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">TR <span>DIGITAL STUDIO</span></a>
+    <div class="navlinks"><a href="#servizi">Servizi</a><a href="#portfolio">Esempi</a><a href="#omaggi">Omaggi</a><a href="#contatti">Contatti</a></div>
+  </nav>
+</header>
+<main id="home">
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Creatività · Cura · Semplicità</div>
+      <h1>Diamo forma<br>alle tue <em>idee.</em></h1>
+      <p class="lead">Materiali digitali curati e accessibili per chi cerca lavoro e per le piccole attività: curriculum, volantini e grafiche social.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://wa.me/39389852615?text=Ciao%20TR%20Digital%20Studio%2C%20vorrei%20un%20preventivo.">Richiedi un preventivo</a>
+        <a class="btn" href="#servizi">Scopri i servizi</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="servizi">
+    <div class="wrap">
+      <div class="eyebrow">Cosa possiamo fare</div>
+      <h2>Servizi semplici, fatti con cura.</h2>
+      <p class="sub">Scegli il servizio che ti serve e raccontaci la tua idea. Ti risponderemo con una proposta chiara prima di iniziare.</p>
+      <div class="grid">
+        <article class="card"><div class="icon">📄</div><h3>CV professionale</h3><p>Impaginazione ordinata, valorizzazione delle esperienze e presentazione chiara delle competenze.</p><div class="price">da 15 €</div></article>
+        <article class="card"><div class="icon">✉️</div><h3>Lettera di presentazione</h3><p>Un testo personalizzato per accompagnare la candidatura e presentarti al meglio.</p><div class="price">da 10 €</div></article>
+        <article class="card"><div class="icon">📣</div><h3>Volantini e grafiche social</h3><p>Contenuti grafici per promozioni, eventi e comunicazioni della tua attività.</p><div class="price">da 10 €</div></article>
+      </div>
+      <p class="sub" style="font-size:12px;margin-top:16px">Prezzi indicativi di lancio. Il prezzo finale viene concordato prima di iniziare, in base alla richiesta.</p>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="wrap">
+      <div class="eyebrow">Portfolio dimostrativo</div>
+      <h2>Alcuni esempi di stile.</h2>
+      <p class="sub">Queste anteprime sono concept dimostrativi, non lavori realizzati per clienti.</p>
+      <div class="portfolio">
+        <div class="sample"><small>01 / CURRICULUM</small><strong>Il tuo percorso,<br>in primo piano.</strong><span>Layout pulito e leggibile</span></div>
+        <div class="sample"><small>02 / PROMO</small><strong>Fatti notare<br>con semplicità.</strong><span>Volantino per attività locali</span></div>
+        <div class="sample"><small>03 / SOCIAL</small><strong>Un'immagine<br>coerente.</strong><span>Grafica per i tuoi canali</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="omaggi">
+    <div class="wrap">
+      <div class="eyebrow">Un piccolo extra, incluso</div>
+      <h2>Omaggi di benvenuto.</h2>
+      <p class="sub">Per ringraziarti di aver scelto TR Digital Studio, alcuni servizi includono un extra gratuito.</p>
+      <div class="grid">
+        <article class="card"><div class="icon">🎁</div><h3>CV professionale</h3><p>Una prima revisione gratuita per correggere dettagli e rifinire il risultato.</p><div class="price">Inclusa</div></article>
+        <article class="card"><div class="icon">💡</div><h3>CV + lettera</h3><p>In omaggio una breve guida pratica per prepararti al colloquio di lavoro.</p><div class="price">Inclusa</div></article>
+        <article class="card"><div class="icon">✨</div><h3>Volantino</h3><p>Una prima modifica semplice inclusa, concordata prima della consegna finale.</p><div class="price">Inclusa</div></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Come funziona</div>
+      <h2>Dal messaggio alla consegna.</h2>
+      <div class="how">
+        <div class="step"><b>01</b><h3>Ci racconti</h3><p class="sub">Spiegaci cosa ti serve e condividi le informazioni necessarie.</p></div>
+        <div class="step"><b>02</b><h3>Concordiamo</h3><p class="sub">Ti confermiamo prezzo, contenuti e tempi prima di iniziare.</p></div>
+        <div class="step"><b>03</b><h3>Ricevi il file</h3><p class="sub">Prepariamo il materiale digitale e te lo inviamo per la revisione.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti">
+    <div class="wrap">
+      <div class="contact">
+        <div class="eyebrow">Parliamone</div>
+        <h2>Hai un progetto in mente?</h2>
+        <p class="sub">Scrivici su WhatsApp per informazioni o per richiedere un preventivo senza impegno.</p>
+        <a class="btn primary" href="https://wa.me/39389852615?text=Ciao%2C%20vorrei%20informazioni%20sui%20servizi%20di%20TR%20Digital%20Studio.">Scrivi su WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 TR Digital Studio · Servizi digitali su richiesta</div></footer>
+<a class="wa" href="https://wa.me/39389852615?text=Ciao%20TR%20Digital%20Studio!" aria-label="Contatta TR Digital Studio su WhatsApp">WhatsApp ↗</a>
+</body>
+</html>
